@@ -1,0 +1,11 @@
+put nome Joao
+put idade 42
+put cidade Recife
+get nome
+get idade
+get cidade
+print
+count
+free
+count
+quit

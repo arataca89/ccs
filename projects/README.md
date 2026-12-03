@@ -16,6 +16,7 @@ tem seu próprio `README.md`, `notes.md` e testes.
 | 007 | [string_utils](007_string_utils/) | Utilitário de linha de comando | `malloc`/`free`, `memcpy`, aritmética de ponteiros, `ptrdiff_t`, array de ponteiros |
 | 008 | [rle](008_rle/) | Ferramenta de sistema | Compressão RLE, leitura/escrita binária, `_setmode`, `ferror`, detecção de corrupção |
 | 009 | [snake](009_snake/) | Jogos e gráficos em terminal | Jogo da cobrinha em ASCII. Terminal (ANSI, `conio.h`/`termios`), input não-bloqueante, fila circular, `malloc`/`free`, `enum`/`struct` |
+| 010 | [hash_table](010_hash_table/) | Estrutura de dados | Tabela hash com encadeamento. Função de hash (djb2), colisões, `malloc`/`free`, `strdup`, prompt |
 
 *(novos projetos serão adicionados aqui)*
 
@@ -43,6 +44,9 @@ Se você está começando em C, leia nesta ordem:
 9. **[009 — snake](009_snake/)** — jogo da cobrinha em ASCII.
    Terminal (ANSI, `conio.h`/`termios`), input não-bloqueante,
    fila circular, `malloc`/`free`, `enum`/`struct`.
+10. **[010 — hash_table](010_hash_table/)** — tabela hash com
+    encadeamento. Função de hash (djb2), colisões, `malloc`/`free`,
+    `strdup`, prompt.
 
 *(a trilha cresce junto com a coleção)*
 
@@ -54,7 +58,7 @@ dificuldade. Assim o leitor encontra o que procura.
 | Categoria | O que cobre | Projetos |
 |---|---|---|
 | Utilitários de linha de comando | Ferramentas do dia a dia (wc, cat, grep...) | [001](001_wc/), [002](002_cat/), [003](003_grep/), [005](005_getopt/), [007](007_string_utils/) |
-| Estruturas de dados | Listas, árvores, hash tables | [004](004_linked_list/) |
+| Estruturas de dados | Listas, árvores, hash tables | [004](004_linked_list/), [010](010_hash_table/) |
 | Ferramentas de sistema | `ls`, `/proc`, syscalls, hexdump, compressão | [006](006_hexdump/), [008](008_rle/) |
 | Redes | Sockets, protocolos | *(em breve)* |
 | Linguagens e parsers | Interpretadores, compiladores | *(em breve)* |

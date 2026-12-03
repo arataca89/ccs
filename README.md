@@ -37,6 +37,7 @@ Cada projeto traz:
 | 007 | [string_utils](projects/007_string_utils/) | Utilitário de linha de comando | Funções de string (`strdup`, `strtrim`, `strsplit`, etc.). `malloc`/`free`, `memcpy`, aritmética de ponteiros, `ptrdiff_t`. |
 | 008 | [rle](projects/008_rle/) | Ferramenta de sistema | Compressão RLE (Run-Length Encoding). Leitura/escrita binária, `_setmode`, `ferror`, detecção de corrupção. |
 | 009 | [snake](projects/009_snake/) | Jogos e gráficos em terminal | Jogo da cobrinha em ASCII. Terminal (ANSI, `conio.h`/`termios`), input não-bloqueante, fila circular, `malloc`/`free`, `enum`/`struct`. |
+| 010 | [hash_table](projects/010_hash_table/) | Estrutura de dados | Tabela hash com encadeamento. Função de hash (djb2), colisões, `malloc`/`free`, `strdup`, prompt. |
 
 *(novos projetos serão adicionados ao longo do tempo — ver
 [sumário detalhado](projects/README.md))*
@@ -130,6 +131,11 @@ contexto de um projeto específico):
 - [`malloc`](docs/malloc-when.md) — quando usar `malloc`.
 - [Funções de terminal](docs/terminal-functions.md) — as funções
   dependentes de plataforma.
+- [Tabela hash](docs/hash-table.md) — o que é, para que serve,
+  onde é usada, como funciona (função de hash, buckets, colisões,
+  encadeamento).
+- [Função de hash](docs/hash-function.md) — o que é, as
+  propriedades, djb2, o shift `(hash << 5) + hash`, colisões.
 - [Guia de estilo do CCS](docs/style-guide.md) — convenções de
   código para todos os projetos.
 - [Compilando um projeto do CCS](docs/compilando.md) — template
