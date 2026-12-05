@@ -62,6 +62,27 @@ verificação manual, para evitar dependência de locale).
 
 **Ver também**: [`isdigit`](#isdigit), [`isspace`](#isspace).
 
+### `isalnum`
+
+**Header**: `<ctype.h>`
+
+**Assinatura**: `int isalnum(int c);`
+
+**O que faz**: retorna não-zero se `c` é uma **letra** ou um
+**dígito** (`isalpha(c) || isdigit(c)`), zero caso contrário.
+
+**Retorno**: não-zero (verdadeiro) ou 0 (falso).
+
+**Onde usamos**: `011_basic_lexer` (`is_ident_char`, para
+verificar se um caractere pode ser parte de um identificador).
+
+**Cuidados**: o argumento é `int` (não `char`), e deve ser um
+valor de `unsigned char` ou `EOF`. Passar `char` diretamente pode
+dar **comportamento indefinido** para valores > 127. Use
+`isalnum((unsigned char)c)`.
+
+**Ver também**: [`isalpha`](#isalpha), [`isdigit`](#isdigit).
+
 ### `isprint`
 
 **Header**: `<ctype.h>`

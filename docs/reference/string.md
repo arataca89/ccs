@@ -288,8 +288,8 @@ o `'\0'`), e retorna o novo ponteiro.
 **Retorno**: ponteiro para a cópia, ou `NULL` se a alocação
 falhar.
 
-**Onde usamos**: **não usamos** ainda (mas é a base de qualquer
-programa que precisa de uma cópia modificável de uma string).
+**Onde usamos**: `010_hash_table` (`hash_table_put`, para copiar
+as chaves e os valores).
 
 **Cuidados**: `strdup` **não é C padrão** (é POSIX). No
 Windows/MSVC, é `_strdup`. O chamador **deve** liberar o

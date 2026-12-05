@@ -38,6 +38,7 @@ Cada projeto traz:
 | 008 | [rle](projects/008_rle/) | Ferramenta de sistema | Compressão RLE (Run-Length Encoding). Leitura/escrita binária, `_setmode`, `ferror`, detecção de corrupção. |
 | 009 | [snake](projects/009_snake/) | Jogos e gráficos em terminal | Jogo da cobrinha em ASCII. Terminal (ANSI, `conio.h`/`termios`), input não-bloqueante, fila circular, `malloc`/`free`, `enum`/`struct`. |
 | 010 | [hash_table](projects/010_hash_table/) | Estrutura de dados | Tabela hash com encadeamento. Função de hash (djb2), colisões, `malloc`/`free`, `strdup`, prompt. |
+| 011 | [basic_lexer](projects/011_basic_lexer/) | Linguagens e parsers | Lexer para o CCS BASIC. Análise léxica, máquina de estados, `enum`/`struct`, `malloc`/`realloc`, `read_all` com doubling. |
 
 *(novos projetos serão adicionados ao longo do tempo — ver
 [sumário detalhado](projects/README.md))*
@@ -136,6 +137,8 @@ contexto de um projeto específico):
   encadeamento).
 - [Função de hash](docs/hash-function.md) — o que é, as
   propriedades, djb2, o shift `(hash << 5) + hash`, colisões.
+- [Lexer](docs/lexer.md) — o que é, o que faz, onde é usado na vida real.
+- [BASIC](docs/basic.md) — a linguagem BASIC (história, sintaxe, dialetos).
 - [Guia de estilo do CCS](docs/style-guide.md) — convenções de
   código para todos os projetos.
 - [Compilando um projeto do CCS](docs/compilando.md) — template

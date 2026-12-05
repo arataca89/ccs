@@ -192,6 +192,36 @@ certo.
 **Ver também**: [`strtol`](#strtol), [`atoi`](#atoi),
 [`errno`](errno.md#errno).
 
+### `strtod`
+
+**Header**: `<stdlib.h>`
+
+**Assinatura**: `double strtod(const char *nptr, char **endptr);`
+
+**O que faz**: converte a string `nptr` em um `double`. `endptr`
+recebe um ponteiro para o primeiro caractere **não consumido**
+pela conversão.
+
+**Retorno**: o valor convertido. Se nenhum dígito for encontrado,
+retorna 0 e `endptr == nptr`. Se o valor estourar `double`,
+retorna `HUGE_VAL` (ou `-HUGE_VAL`) e seta `errno = ERANGE`.
+
+**Onde usamos**: `011_basic_lexer` (`tokenize`, para converter o
+lexeme de um número para `double`).
+
+**Cuidados**: como `strtol`, **sempre** verifique `endptr` para
+detectar erros:
+
+- `*endptr != '\0'`: sobrou lixo depois do número (`"3.14abc"`).
+- `endptr == nptr`: nada foi convertido (`"abc"`, `""`).
+
+**Diferença de `strtol`**: `strtod` retorna `double` (ponto
+flutuante), e aceita notação científica (`"1.5e3"` = 1500).
+
+**Ver também**: [`strtol`](#strtol), [`strtoul`](#strtoul),
+[`atoi`](#atoi), [`errno`](errno.md#errno).
+
+
 ### `atoi`
 
 **Header**: `<stdlib.h>`
